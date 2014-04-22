@@ -16,7 +16,7 @@ VP 9.9 uses an automatic depth ordering system for transparent objects like flas
 
 This issue can manifest itself as lights not showing or being partly cut off, alpha ramps having visual glitches, light halos overwriting table elements which are supposed to be visible, and so on.
 
-To fix this, a new Depth Bias parameter has been introduced to these objects. A negative Depth Bias value pulls the object closer to the camera (for the purpose of depth sorting only, the objects are not actually moved) and therefore makes it render later. A positive Depth Bias value makes the object render earlier.
+To fix this, a new Depth Bias parameter has been introduced to these objects. A negative Depth Bias value pulls the object closer to the camera (for the purpose of depth sorting only, the objects are not actually moved) and therefore makes it render later. A positive Depth Bias value makes the object render earlier. Depth Bias is specified in VP length units.
 
 The most common problem of transparent lights (realized through alpha ramps or similar methods) not rendering properly is usually easily fixed by assigning them a negative Depth Bias.
 
