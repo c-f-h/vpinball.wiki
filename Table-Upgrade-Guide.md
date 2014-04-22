@@ -77,4 +77,4 @@ VP10 has a completely overhauled physics engine; see the page on [VP10 physics](
 4. Due to the extra energy needed to get the ball rolling, plungers, slingshots, bumpers, etc., typically all need to have their force increased by 20-40%.
 5. Physics scripts like BMPR or light tap scripts should not be used with the new physics engine. Also, many VP9 tables have small helper routines which adjust the velocity of the ball on ramps etc, these often do not work well and should be removed.
 
-See the page on [VP10 flipper parameters](VP10-Physics#flipper-parameters) for more help on how to tune these values!
+See the page on [VP10 physics parameters](VP10-Physics#physics-parameters)  and [flipper parameters](VP10-Physics#flipper-parameters) for more help on how to tune these values!
