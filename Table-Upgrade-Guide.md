@@ -53,6 +53,7 @@ Again, calls to these functions are obsolete in all DirectX 9 versions of VP and
 Many objects in legacy VP9 were first pre-rendered to a number of animation sprites and then blitted onto the playfield. In DX9, these elements are typically rendered completely dynamically. Therefore, some properties are now obsolete and will be removed in VP10:
 
 Gate: `Animations`
+
 Spinner: `Animations`
 
 ### Sprite flippers
