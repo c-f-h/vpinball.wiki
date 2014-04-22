@@ -47,3 +47,9 @@ In VP 9.9 and onwards, the entire screen is rendered every frame, and therefore 
 Later DX7 versions (VP 9.2.0 and later) introduced script functions, `UpdateRegions` and `TriggerSingleUpdate`, which were designed to make the use of region update lights as described above unnecessary.
 
 Again, calls to these functions are obsolete in all DirectX 9 versions of VP and should be removed completely.
+
+### Sprite flippers
+
+Some VP9 tables make the flippers invisible by setting their color to pure black and then rendering bitmapped flippers in their place. This is done to enable decorations on top of the flippers. On modern tables, it's better to use a primitive which is rotated along with the flipper.
+
+In VP10, it will be possible to replace the flipper model completely with a custom flipper mesh.
