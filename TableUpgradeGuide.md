@@ -38,7 +38,7 @@ This technique is already fully supported in VP 9.9 and is therefore the recomme
 
 ### Region update lights
 
-A common technique in legacy VP9 were completely black light objects (rarely also other object types were used) which were completely invisible and had the sole purpose of making the engine update the visuals of whatever was behind them. This was due to the design of the DirectX 7 engine, which had a region-based update system and tried to render only changed parts of the screen.
+A common technique in legacy VP9 were pure black light objects (rarely also other object types were used) which were completely invisible and had the sole purpose of making the engine update the visuals of whatever was behind them. This was due to the design of the DirectX 7 engine, which had a region-based update system and tried to render only changed parts of the screen.
 
 In VP 9.9 and onwards, the entire screen is rendered every frame, and therefore these update lights are not needed anymore. They should be removed completely.
 
