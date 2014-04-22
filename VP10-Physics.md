@@ -7,6 +7,22 @@ VP 10 has a completely overhauled and much more realistic physics engine. The ma
 * Flippers are now simulated as true dynamic rigid bodies which have forces from the solenoid, the return spring and the ball acting on them and accelerate accordingly. They will also properly bounce off their stoppers instead of just moving to maximum extension and then stopping. In practice, this means that flipper/ball interaction is now much more realistic and less binary. Post passes, light taps, cradle separations, drop and live catches are now all possible. Furthermore, the simulation of the friction of the flipper rubbers greatly improves aiming.
 
 
+### Physics parameters
+
+These parameters are found under Backdrop > Physics & Graphics.
+
+##### Gravity
+
+Gravitational acceleration. The parameters in VP10 are tuned in such a way that a value of 1 for this corresponds to the true Earth acceleration as long as the table respects the standard VP units of length, 1 VP unit = .53975 mm.
+
+There should never be a need to change this value to something other than 1 unless that table uses a different length scale.
+
+##### Playfield Friction
+
+The friction of the playfield. The higher this is, the faster the ball transitions from sliding to rolling, and the stronger the effect of spin on the ball trajectory. If this is set very low, the ball feels like it's made of ice, and if it's set high, the ball feels almost "glued" to the playfield.
+
+Decent values seem to be 0.08-0.10.
+
 ### Flipper parameters
 
 ##### Mass
