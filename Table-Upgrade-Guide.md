@@ -53,3 +53,17 @@ Again, calls to these functions are obsolete in all DirectX 9 versions of VP and
 Some VP9 tables make the flippers invisible by setting their color to pure black and then rendering bitmapped flippers in their place. This is done to enable decorations on top of the flippers. On modern tables, it's better to use a primitive which is rotated along with the flipper.
 
 In VP10, it will be possible to replace the flipper model completely with a custom flipper mesh.
+
+
+
+## Upgrading to VP10 physics
+
+VP10 has a completely overhauled physics engine; see the page on [VP10 physics](VP10-Physics) for more information. Here are some very basic instructions for modifying a VP9 table to work with VP10 physics:
+
+1. Backdrop > Physics & Graphics:  set Gravity to 1; set Playfield Friction to 0.1
+2. Table properties > Slope & Dimensions: set the table slope (around 6 on modern DMD tables, lower for older SS and EM tables)
+3. Select all flippers and adjust the physics parameters: Mass 1, Strength around 1000-3000, Elasticity 0.8-0.9, Friction 0.8, Return Strength Ratio 0.10
+4. Due to the extra energy needed to get the ball rolling, plungers, slingshots, bumpers, etc., typically all need to have their force increased by 20-40%.
+5. Physics scripts like BMPR or light tap scripts should not be used with the new physics engine. Also, many VP9 tables have small helper routines which adjust the velocity of the ball on ramps etc, these often do not work well and should be removed.
+
+See the page on [VP10 flipper parameters](VP10-Physics#flipper-parameters) for more help on how to tune these values!
