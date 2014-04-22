@@ -24,7 +24,7 @@ The most common problem of transparent lights (realized through alpha ramps or s
 
 ## Future-proofing VP9 tables for VP10
 
-The methods mentioned above are generally sufficient to make legacy VP9 tables render correctly in VP 9.9. However, since VP10 is already on the horizon, it's a good idea to start now getting rid of old methods which won't be supported in VP10 anymore.
+The methods mentioned above are generally sufficient to make legacy VP9 tables render correctly in VP 9.9. However, since VP10 is already on the horizon, it's a good idea to start now on getting rid of old methods which won't be supported in VP10 anymore.
 
 ### Multiple overlapping light objects (fading lights)
 
@@ -35,3 +35,15 @@ VP 9.9 emulates this behavior by sorting all playfield lights according to when 
 There is a much simpler way to realize these fading lights in VP 9.9 and onwards: the texture of the light object can be changed through the script directly (see the `OffImage` and `OnImage` properties of the Light object). This means that only a single light object needs to be used per playfield light, which also improves performance since it reduces the number of lights the engine has to render each frame.
 
 This technique is already fully supported in VP 9.9 and is therefore the recommended approach for new and updated tables. The community will presumably develop new vbs scripts to replace the legacy fading light routines soon.
+
+### Region update lights
+
+A common technique in legacy VP9 were completely black light objects (rarely also other object types were used) which were completely invisible and had the sole purpose of making the engine update the visuals of whatever was behind them. This was due to the design of the DirectX 7 engine, which had a region-based update system and tried to render only changed parts of the screen.
+
+In VP 9.9 and onwards, the entire screen is rendered every frame, and therefore these update lights are not needed anymore. They should be removed completely.
+
+### Region updates triggered from script
+
+Later DX7 versions (VP 9.2.0 and later) introduced script functions, `UpdateRegions` and `TriggerSingleUpdate`, which were designed to make the use of region update lights as described above unnecessary.
+
+Again, calls to these functions are obsolete in all DirectX 9 versions of VP and should be removed completely.
