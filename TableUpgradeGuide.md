@@ -19,3 +19,19 @@ This issue can manifest itself as lights not showing or being partly cut off, al
 To fix this, a new Depth Bias parameter has been introduced to these objects. A negative Depth Bias value pulls the object closer to the camera (for the purpose of depth sorting only, the objects are not actually moved) and therefore makes it render later. A positive Depth Bias value makes the object render earlier.
 
 The most common problem of transparent lights (realized through alpha ramps or similar methods) not rendering properly is usually easily fixed by assigning them a negative Depth Bias.
+
+
+
+## Future-proofing VP9 tables for VP10
+
+The methods mentioned above are generally sufficient to make legacy VP9 tables render correctly in VP 9.9. However, since VP10 is already on the horizon, it's a good idea to start now getting rid of old methods which won't be supported in VP10 anymore.
+
+### Multiple overlapping light objects (fading lights)
+
+Most VP9 tables realize fading playfield lights by layering multiple light objects with the same shape, but different textures on top of each other. The light with the last changed state would then be drawn on top of all others, making it the only visible one.
+
+VP 9.9 emulates this behavior by sorting all playfield lights according to when they were last updated. This however comes at a certain cost in complexity and performance and will not be supported in VP10.
+
+There is a much simpler way to realize these fading lights in VP 9.9 and onwards: the texture of the light object can be changed through the script directly (see the `OffImage` and `OnImage` properties of the Light object). This means that only a single light object needs to be used per playfield light, which also improves performance since it reduces the number of lights the engine has to render each frame.
+
+This technique is already fully supported in VP 9.9 and is therefore the recommended approach for new and updated tables. The community will presumably develop new vbs scripts to replace the legacy fading light routines soon.
