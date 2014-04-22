@@ -24,7 +24,7 @@ The most common problem of transparent lights (realized through alpha ramps or s
 
 ## Future-proofing VP9 tables for VP10
 
-The methods mentioned above are generally sufficient to make legacy VP9 tables render correctly in VP 9.9. However, since VP10 is already on the horizon, it's a good idea to start now on getting rid of old methods which won't be supported in VP10 anymore.
+The tweaks described above are generally sufficient to make legacy VP9 tables render correctly in VP 9.9. However, since VP10 is already on the horizon, it's a good idea to start now on getting rid of old methods which won't be supported in VP10 anymore.
 
 ### Multiple overlapping light objects (fading lights)
 
