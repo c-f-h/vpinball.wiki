@@ -15,7 +15,7 @@ These parameters are found under Backdrop > Physics & Graphics.
 
 Gravitational acceleration. The parameters in VP10 are tuned in such a way that a value of 1 for this corresponds to the true Earth acceleration as long as the table respects the standard VP units of length, 1 VP unit = .53975 mm.
 
-There should never be a need to change this value to something other than 1 unless that table uses a different length scale.
+There should never be a need to change this value to something other than 1 unless the table uses a different length scale.
 
 ##### Playfield Friction
 
