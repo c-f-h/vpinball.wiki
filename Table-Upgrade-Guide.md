@@ -60,7 +60,7 @@ In VP10, it will be possible to replace the flipper model completely with a cust
 
 VP10 has a completely overhauled physics engine; see the page on [VP10 physics](VP10-Physics) for more information. Here are some very basic instructions for modifying a VP9 table to work with VP10 physics:
 
-1. Backdrop > Physics & Graphics:  set Gravity to 1; set Playfield Friction to 0.1
+1. Backdrop > Physics & Graphics:  Gravity 1, Playfield Friction 0.08-0.1
 2. Table properties > Slope & Dimensions: set the table slope (around 6 on modern DMD tables, lower for older SS and EM tables)
 3. Select all flippers and adjust the physics parameters: Mass 1, Strength around 1000-3000, Elasticity 0.8-0.9, Friction 0.8, Return Strength Ratio 0.10
 4. Due to the extra energy needed to get the ball rolling, plungers, slingshots, bumpers, etc., typically all need to have their force increased by 20-40%.
