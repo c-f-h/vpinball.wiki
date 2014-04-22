@@ -62,6 +62,9 @@ Some VP9 tables make the flippers invisible by setting their color to pure black
 
 In VP10, it will be possible to replace the flipper model completely with a custom flipper mesh.
 
+### Acrylic ramps
+
+Ramps with the "Acrylic" type are used in some old tables to emulate transparent ramps. Alpha ramps are a much better way to do this, and Acrylic ramps will be removed in VP10.
 
 
 ## Upgrading to VP10 physics
