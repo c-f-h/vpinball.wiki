@@ -37,6 +37,18 @@ This is the force (actually, torque) with which the solenoid accelerates the fli
 
 A reasonable range for this is 1000-3000, obviously depending a lot on the era of flippers being simulated and the desired speed of the game.
 
+##### Elasticity
+
+This is basically the bounciness of the flipper rubber. There's a twist, however: real rubber is less bouncy when it is hit at a higher velocity. Therefore, the elasticity is decreased when the ball hits the flipper at higher velocities. The exact amount of this falloff will be configurable in the future.
+
+Good defaults for this value seem to be 0.8-0.9.
+
+##### Friction
+
+This is how much the rubber "grips" the ball. It turns out that this value is very important for making shots close to the center of the playfield possible with a moving ball, as well as enabling backhands. In general it affects the aiming on all shots, but also makes a spinning ball deflect off the flipper in the proper direction.
+
+A good default seems to be 0.8.
+
 ##### Return Strength Ratio
 
 This is the force of the return spring which pulls the flipper back down, relative to the solenoid force which pulls the flipper forward. For instance, at 0.10, the force of the return spring will be 1/10th of that of the solenoid. Due to how acceleration and velocity work, the time the flipper needs to return to its home position is about three times longer than that for the forward stroke in this example (square root of 10, to be precise).
@@ -44,15 +56,3 @@ This is the force of the return spring which pulls the flipper back down, relati
 If you make this smaller, not only will the flipper return slower, but it will also pick up less speed if you briefly release the flipper and then press it again since it has less time to accelerate. A smaller value therefore makes it easier to do flipper tricks which involve light taps, such as cradle separations and flick passes.
 
 Try the range 0.07-0.10 to start with and experiment from there.
-
-##### Elasticity
-
-This is basically the bounciness of the flipper rubber. There's a twist, however: real rubber is less bouncy when it is hit at a higher velocity. Therefore, the elasticity is decreased when the ball hits the flipper at higher velocities. The exact amount of this falloff will be configurable in the future.
-
-Good defaults for this value seem to be 0.8-0.9.
- 
-##### Friction
-
-This is how much the rubber "grips" the ball. It turns out that this value is very important for making shots close to the center of the playfield possible with a moving ball, as well as enabling backhands. In general it affects the aiming on all shots, but also makes a spinning ball deflect off the flipper in the proper direction.
-
-A good default seems to be 0.8.
