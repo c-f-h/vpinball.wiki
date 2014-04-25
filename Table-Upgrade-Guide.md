@@ -78,3 +78,5 @@ VP10 has a completely overhauled physics engine; see the page on [VP10 physics](
 5. Physics scripts like BMPR or light tap scripts should not be used with the new physics engine. Also, many VP9 tables have small helper routines which adjust the velocity of the ball on ramps etc, these often do not work well and should be removed.
 
 See the page on [VP10 physics parameters](VP10-Physics#physics-parameters)  and [flipper parameters](VP10-Physics#flipper-parameters) for more help on how to tune these values!
+
+BigBoss gives some additional guidelines in this forum post: http://www.vpforums.org/index.php?showtopic=27416&page=17#entry263100
