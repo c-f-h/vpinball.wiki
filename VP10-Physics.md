@@ -23,6 +23,13 @@ The friction of the playfield. The higher this is, the faster the ball transitio
 
 Decent values seem to be 0.08-0.10.
 
+##### Nudge Time
+
+The time it takes the table to complete a swing plus back swing when digital (keyboard) nudging is applied by means of the `Nudge` script function. One unit here means 10 ms.
+
+The default value is 5 (corresponding to 50 ms).
+
+
 ### Flipper parameters
 
 ##### Mass
