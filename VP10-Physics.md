@@ -52,7 +52,7 @@ Good defaults for elasticity seem to be 0.8-0.9, with a falloff of 0.3.
 
 ##### Friction
 
-This is how much the rubber "grips" the ball. It turns out that this value is very important for making shots close to the center of the playfield possible with a moving ball, as well as enabling backhands. In general it affects the aiming on all shots, but also makes a spinning ball deflect off the flipper in the proper direction.
+This describes how much the rubber "grips" the ball. This value is very important for enabling center shots on the playfield with a moving ball, as well as backhands. In general it affects the aiming on all shots, but also makes a spinning ball deflect off the flipper in the proper direction.
 
 A good default seems to be 0.8.
 
