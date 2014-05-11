@@ -44,11 +44,11 @@ This is the force (actually, torque) with which the solenoid accelerates the fli
 
 A reasonable range for this is 1000-3000, obviously depending a lot on the era of flippers being simulated and the desired speed of the game.
 
-##### Elasticity
+##### Elasticity and Elasticity Falloff
 
-This is basically the bounciness of the flipper rubber. There's a twist, however: real rubber is less bouncy when it is hit at a higher velocity. Therefore, the elasticity is decreased when the ball hits the flipper at higher velocities. The exact amount of this falloff will be configurable in the future.
+This is basically the bounciness of the flipper rubber. Since real rubber is less bouncy when it is hit at a higher velocity, the Falloff parameter allows decreasing the elasticity for faster impacts. A value of 0 for falloff means no falloff, i.e., elasticity does not depend on velocity, and a value of 1.0 means that elasticity is halved at an impact velocity of 1 m/s.
 
-Good defaults for this value seem to be 0.8-0.9.
+Good defaults for elasticity seem to be 0.8-0.9, with a falloff of 0.3.
 
 ##### Friction
 
