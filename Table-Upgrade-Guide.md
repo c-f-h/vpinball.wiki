@@ -69,7 +69,7 @@ Ramps with the "Acrylic" type are used in some old tables to emulate transparent
 
 ## Upgrading to the VP10 renderer
 
-First, make sure that you have done everything under Future-proofing above. The following are breaking changes between VP9 and VP10.
+First, make sure that you have done everything under [Future-proofing](#future-proofing-vp9-tables-for-vp10) above. The following are breaking changes between VP9 and VP10.
 
 ### Camera positioning
 
