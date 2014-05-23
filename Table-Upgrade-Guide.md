@@ -80,7 +80,7 @@ To fix old tables, set the X Scale and Y Scale to 1, set the X Offset and Y Offs
 
 ### Light source positioning
 
-In VP9, all light sources had their Z component flipped. To fix this, go to the "Lightsources" pane on the table and change the sign (+/-) on the Z components of all light source positions and directions.
+In VP9, all light sources had their Z component flipped. To fix this, go to the "Lightsources" pane on the table and change the sign (+/-) on the Z components of all light source positions and directions. If the light parameters are all 0, you don't need to do anything.
 
 
 ### Scripting changes
