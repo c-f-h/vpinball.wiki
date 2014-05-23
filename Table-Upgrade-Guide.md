@@ -67,7 +67,7 @@ In VP10, it will be possible to replace the flipper model completely with a cust
 Ramps with the "Acrylic" type are used in some old tables to emulate transparent ramps. Alpha ramps are a much better way to do this, and Acrylic ramps will be removed in VP10.
 
 
-## Upgrading to the VP10 renderer
+## Porting tables to VP10
 
 First, make sure that you have done everything under [Future-proofing](#future-proofing-vp9-tables-for-vp10) above. The following are breaking changes between VP9 and VP10.
 
@@ -77,8 +77,16 @@ The bugs in the VP9 camera positioning routine have been fixed for VP10. This me
 
 To fix old tables, set the X Scale and Y Scale to 1, set the X Offset and Y Offset to 0, and adjust from there if needed.
 
+### Scripting changes
 
-## Upgrading to VP10 physics
+The `IsVisible` property on ramps and flashers has been renamed to `Visible` to be consistent with all other objects.
+
+The `Alpha` property on ramps is now called `Transparent` to be consistent with walls and to avoid confusion with the `Opacity` parameter. In most cases, however, `Alpha` was used to toggle the visibility of ramps, and this should be done using `Visibility` now.
+
+Functions `UpdateRegions` and `TriggerRegionUpdate` are not needed anymore and have been removed.
+
+
+### Upgrading to VP10 physics
 
 VP10 has a completely overhauled physics engine; see the page on [VP10 physics](VP10-Physics) for more information. Here are some very basic instructions for modifying a VP9 table to work with VP10 physics:
 
