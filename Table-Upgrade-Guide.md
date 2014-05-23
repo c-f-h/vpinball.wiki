@@ -89,7 +89,7 @@ The `IsVisible` property on ramps and flashers has been renamed to `Visible` to 
 
 The `Alpha` property on ramps is now called `Transparent` to be consistent with walls and to avoid confusion with the `Opacity` parameter. In most cases, however, `Alpha` was used to toggle the visibility of ramps, and this should be done using the `Visible` property now.
 
-Functions `UpdateRegions` and `TriggerRegionUpdate` are not needed anymore and have been removed.
+Functions `UpdateRegions` and `TriggerSingleUpdate` are not needed anymore and have been removed.
 
 
 ### Upgrading to VP10 physics
