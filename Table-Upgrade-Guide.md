@@ -87,6 +87,8 @@ In VP9, all light sources had their Z component flipped. To fix this, go to the 
 
 The `IsVisible` property on ramps and flashers has been renamed to `Visible` to be consistent with all other objects. Transparent ramps can now have their visibility toggled using this property.
 
+The `TopVisible` property on primitives has been renamed to `Visible` for consistency.
+
 The `Alpha` property on ramps is now called `Transparent` to be consistent with walls and to avoid confusion with the `Opacity` parameter. In most cases, however, `Alpha` was used to toggle the visibility of ramps, and this should be done using the `Visible` property now.
 
 Functions `UpdateRegions` and `TriggerSingleUpdate` are not needed anymore and have been removed.
