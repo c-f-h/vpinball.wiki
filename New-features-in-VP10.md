@@ -41,3 +41,16 @@ For Each e in GetElements()
 	End If
 Next
 ```
+
+### Getting a table element by name
+
+The new global script function `GetElementByName(str)` returns the element with the given name, or `Nothing` if no element with that name exists.
+
+Note that this function currently has to search through all objects, so it can be slow to use it many times per frame. It's best to use it at startup and store the result in a variable.
+
+```vb
+' Get the ramp named "Ramp42" and store it in a variable.
+Const rampNr = 42
+Dim myRamp
+Set myRamp = GetElementByName("Ramp" & rampNr)
+```
