@@ -12,18 +12,20 @@ The new global script function `GetElements()` returns an array containing all e
 
 ```vb
 Dim e
+' Set opacity of all transparent walls to 100
 For Each e in GetElements()
 	If TypeName(e) = "Wall" Then
-		If e.Transparent Then e.Opacity = 100 End If
+		If e.Transparent Then e.Opacity = 100
 	End If
 Next
 ```
 
 ```vb
-' Set opacity of all objects whose name starts with "abc" to 100
+' Hide all objects whose name starts with "abc"
+Dim e
 For Each e in GetElements()
 	If Left(e.Name, 3) = "abc" Then
-		e.Opacity = 100
+		e.Visible = 0
 	End If
 Next
 ```
