@@ -2,7 +2,7 @@
 
 Walls/surfaces can now be made transparent by checking the according checkbox in their properties.
 
-To specify the amount of transparency, there are two options. The first is the `Opacity` property, which can be set from the editor or via script: 0 means completely transparent and therefore invisible, 255 means fully opaque (no transparency). The second way is to assign the wall a texture which has an alpha channel. These two methods can also be combined.
+To specify the amount of transparency, there are two options. The first is the `Opacity` property, which can be set from the editor or via script: 0 means completely transparent and therefore invisible, 255 means fully opaque (no transparency). The second way is to assign the wall a texture which has an alpha channel. These two methods can also be combined, in which case the alpha channel of the texture will modulate the Opacity setting.
 
 
 ## Opacity settings on ramps
