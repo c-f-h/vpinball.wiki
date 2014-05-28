@@ -18,3 +18,12 @@ For Each e in GetElements()
 	End If
 Next
 ```
+
+```vb
+' Set opacity of all objects whose name starts with "abc" to 100
+For Each e in GetElements()
+	If Left(e.Name, 3) = "abc" Then
+		e.Opacity = 100
+	End If
+Next
+```
