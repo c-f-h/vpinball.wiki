@@ -8,7 +8,7 @@ The new global script function `GetBalls()` returns an array containing all ball
 
 ### Getting all table elements
 
-The new global script function `GetElements()´ returns an array containing all elements which were placed on the table in the editor. This can be used to preprocess objects based on their name or type, for instance.
+The new global script function `GetElements()` returns an array containing all elements which were placed on the table in the editor. This can be used to preprocess objects based on their name or type, for instance.
 
 ```vb
 Dim e
