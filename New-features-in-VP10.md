@@ -23,8 +23,8 @@ The new global script function `GetElements()` returns an array containing all e
 Note that this function can return hundreds or thousands of objects on a complex table, so it should only be used during the initialization phase of the table to avoid performance problems.
 
 ```vb
-Dim e
 ' Set opacity of all transparent walls to 100
+Dim e
 For Each e in GetElements()
 	If TypeName(e) = "Wall" Then
 		If e.Transparent Then e.Opacity = 100
