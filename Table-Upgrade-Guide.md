@@ -93,6 +93,8 @@ The `Alpha` property on ramps is now called `Transparent` to be consistent with 
 
 Functions `UpdateRegions` and `TriggerSingleUpdate` are not needed anymore and have been removed.
 
+The property `CollisionMass` of the ball object was renamed to `Mass` and affects all physical interactions now, not only ball/ball collisions.
+
 
 ### Upgrading to VP10 physics
 
