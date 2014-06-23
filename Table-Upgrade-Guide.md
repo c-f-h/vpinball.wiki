@@ -28,6 +28,8 @@ The tweaks described above are generally sufficient to make legacy VP9 tables re
 
 ### Multiple overlapping light objects (fading lights)
 
+_Note: VP10 now has a changed light system, so the following isn't completely correct for VP10 tables. Overlapping lights still have to be reduced to one, though._
+
 Most VP9 tables realize fading playfield lights by layering multiple light objects with the same shape, but different textures on top of each other. The light with the last changed state would then be drawn on top of all others, making it the only visible one.
 
 VP 9.9 emulates this behavior by sorting all playfield lights according to when they were last updated. This however comes at a certain cost in complexity and performance and will not be supported in VP10.
