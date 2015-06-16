@@ -1,10 +1,14 @@
- Most of the recent tables use cController 1 = vPinmame, 2 = UVP, 3 = B2S and now 4 = B2S with DOF (disable VP mech related sounds).  The approach here is to add one more cController value
+Most of the recent tables use cController 1 = vPinmame, 2 = UVP, 3 = B2S and now 4 = B2S with DOF (disable VP mech related sounds).  The approach here is to add one more cController value
  
 cController = 0 will mean "Read controller setting from the Visual Pinball\User\cController.txt file.   Users can create the cController.txt file and put in desired default controller (1, 2, 3 or 4) and all tables with cController = 0 would launch with the desired controller.  If you want to over-ride the default controller, just open the script and set it to 1,2,3 or 4 and then the value in cController.txt would be ignored.  The benefit obviously is that you can download a table and put it on your laptop and it runs vPinMame.  Download it to your pincab and the same table without script changes now runs B2S server with DOF
  
 For this to work, authors would need to release future VP tables with script support to read from the cController.txt file and a default value of cController = 0.  Below is a working version of LoadVPM subroutine that supports the cController.txt file (If this file does not exist the script below will create one automatically and default it to 1 (vPinmame)
 
-`'******************* Options *********************
+Original discussion here: http://www.vpforums.org/index.php?showtopic=30210
+
+
+`
+'******************* Options *********************
 ' DMD/Backglass Controller Setting
 Const cController = 0		'0=Use value defined in cController.txt, 1=VPinMAME, 2=UVP server, 3=B2S server, 4=B2S with DOF (disable VP mech sounds)
 '*************************************************
@@ -65,4 +69,5 @@ Function SoundFX (sound)
     Else
         SoundFX = sound
     End If
-End Function`
+End Function
+`
